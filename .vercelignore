@@ -1,0 +1,4 @@
+# Tidak ikut deploy. Lisensi font (assets/fonts/LICENSE-Archivo.txt) tetap ikut.
+/docs
+/tests
+*.md
